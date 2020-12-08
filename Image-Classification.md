@@ -23,10 +23,6 @@ Earlier machine learning algorithms were used for image classification which sho
 
 3. Neural Network is a computational model that works in a similar way to the neurons in the human brain. Each neuron takes an input, performs some operations then passes the output to the following neuron.
 
-**Why does it work so well?**
-
-![](images/image.png)
-
 **Why choose deep learning?** 
 
 1. After going through all the options available to us for image classification , we found out that deep learning suits the best for large scale image classification.
@@ -36,7 +32,7 @@ Earlier machine learning algorithms were used for image classification which sho
 
 **Ensemble Learning** 
 
-Ensemble learning is one of the various prototypes of deep learning which is advantageous in various machine learning applications. Ensemble method can be thought of as a machine learning model that involves a set of various individual models working parallelly on the same dataset to produce a better accuracy result as compared to any of the individual models working alone . This ensemble model comprises of three individual models – Convolutional Neural Network(CNN), Long Short Term Memory networks(LSTM) and Multi-layer Perceptron Network (MLP).. We would be using this powerful tool to categorise images in the Fashion MNIST dataset which comprises of 60,000 training dataset images and 10,000 test images.
+Ensemble learning is one of the various prototypes of deep learning which is advantageous in various machine learning applications. Ensemble method can be thought of as a machine learning model that involves a set of various individual models working parallelly on the same dataset to produce a better accuracy result as compared to any of the individual models working alone . This ensemble model comprises of three individual models – Convolutional Neural Network(CNN), Long Short Term Memory networks(LSTM) and Multi-layer Perceptron Network (MLP).. We would be using this powerful tool to categorize images in the Fashion MNIST dataset which comprises of 60,000 training dataset images and 10,000 test images.
 
 **Dataset** 
 
