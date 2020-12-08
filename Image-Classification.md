@@ -1,5 +1,3 @@
-# Image Clasification
-
 **Introduction: What is image classification**
 
 Image classification is a procedure in image processing to automatically classify a large number of  images  based on its visual content. The intent of the classification process is to categorize similar images into predefined meaningful classes.
@@ -43,7 +41,7 @@ Ensemble learning is one of the various prototypes of deep learning which is adv
 3. All the images in the dataset have light gray background((hexadecimal color: #fdfdfd) and the products fall in different categories like -  men, women, kids and neutral.
 4. All the images of Fashion MNIST dataset  are classified into one of the following 10 categories - t-shirts, trousers, pullovers, dresses, coats, sandals, shirts, sneakers, bags, and ankle boots.
 
-**Convolutional Neural Network(CNN) **
+**Convolutional Neural Network(CNN)**
 
 1. Convolutional Neural Network is a  deep learning archetype that is predominantly used to classify images and group them based on similarity in features.
 2. It encompasses three types of layers - convolutional layers, pooling layers and fully-connected layers.
@@ -110,7 +108,7 @@ In artificial neural networks, the activation function of a node defines the 
 4. ReLU is linear (identity) for all positive values, and zero for all negative values.
 5. ReLU has been used in the hidden layers in our architectures for activation.
 
-Softmax Function
+**Softmax Function**
 
 1. The softmax function, also known as softargmax or normalized exponential function is a function that takes as input a vector of K real numbers, and normalizes it into a probability distribution consisting of K probabilities. 
 
@@ -119,7 +117,7 @@ Softmax Function
 3. Furthermore, the larger input components will correspond to larger probabilities.
 Softmax is often used in neural networks, to map the non-normalized output of a network to a probability distribution over predicted output classes.
 
-**Experimental Results **
+**Experimental Results**
 
 1. The proposed algorithm was implemented on all the above mentioned corpora and the results obtained are discussed in this section. 
 2. The experiments were performed using Python 3.6 on a Dell hex core (2.4 GHz.) laptop with Nvidia GeForce GTX 1060 GPU. 
@@ -129,9 +127,7 @@ Softmax is often used in neural networks, to map the non-normalized output of a
 
 The experiments show that CNN performs the best among the individual base learners for image classification of the Fashion MNIST dataset, while MLP performs the worst. The hard voting technique which takes the majority of the predictions is better than LSTM and MLP, however doesn’t match up to the accuracy of CNN. The soft averaging technique is comparable to the CNN in terms of performance. The soft voting technique is modified with weights associated with each of the models in the ratio 1:1:2 for MLP, LSTM and CNN respectively. The modified architecture shows improvement in accuracy and even outperforms the CNN, which is the most practiced image classification technique. 
 
-
-
-References
+**References**
 
 1. Faliang Huang, Guoqing Xie, Ruliang Xiao. Research on Ensemble Learning
 2. Han Xiao, Roland Vollgraf, Kashif Rasul. Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms
