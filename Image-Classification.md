@@ -23,6 +23,10 @@ Earlier machine learning algorithms were used for image classification which sho
 
 3. Neural Network is a computational model that works in a similar way to the neurons in the human brain. Each neuron takes an input, performs some operations then passes the output to the following neuron.
 
+**Why does it work so well?**
+
+![](images/image.png)
+
 **Why choose deep learning?** 
 
 1. After going through all the options available to us for image classification , we found out that deep learning suits the best for large scale image classification.
